@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the FLIX-DitroniX-Power-Energy-Monitors-Firmware wiki!
 
 ### Current sensing and calibration
