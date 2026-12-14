@@ -2,14 +2,20 @@
 
 [Back to the wiki home](Home)
 
-## FLiX Updates
+## Latest updates
 
 - 250615 - Updated ESPAsyncWebServer due to library changes.
 	 -  Removed: me-no-dev/ESP Async WebServer @ ^1.2.3
 	 -  Added: esp32async/ESPAsyncWebServer@^3.7.8
 	 -  Disabled PWM.  Requires updating
 	 -  Version: 250112 to 250615
+
   - 250112 - Tweaks
+
+## Repository update history
+
+### FLiX Updates
+
   - 250111 - Main  Release.
 	 -  Supports ATM90E32
 	 -  Supports ATM90E36
@@ -18,12 +24,15 @@
 	 -  Various Bug fixes
 	 -  Japan Voltage Support
 	 -  Voltage and Current Harmonics
+
   - 231129 - Beta Release Primarily for the ATM09E32 with basic ATM90E36 support.
 
-## FLiX PiHat Updates
+### FLiX PiHat Updates
 
 - 250615 - Beta version being tested prior to upload
+
   - 250601 - Beta Release being tested on updated ESPuno Pi Zero boards
+
   - 250407 - Internal preparation for **FLiX PiHat** (For IPEM PiHat and  IPEM PiHat Lite boards)
 	 -  Supports only ATM90E36
 	 -  Supports IPEM PiHats via ESP32 Interposer
