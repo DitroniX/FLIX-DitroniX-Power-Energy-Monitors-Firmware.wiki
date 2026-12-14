@@ -4,15 +4,17 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 - 250615 - Updated ESPAsyncWebServer due to library changes.
 	 -  Removed: me-no-dev/ESP Async WebServer @ ^1.2.3
 	 -  Added: esp32async/ESPAsyncWebServer@^3.7.8
 	 -  Disabled PWM.  Requires updating
 	 -  Version: 250112 to 250615
 
-  - 250112 - Tweaks
-
 ## Repository update history
+
+  - 250112 - Tweaks
 
 ### FLiX Updates
 
