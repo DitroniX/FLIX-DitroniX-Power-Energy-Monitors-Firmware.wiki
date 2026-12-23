@@ -2,6 +2,12 @@
 
 Welcome to the FLIX-DitroniX-Power-Energy-Monitors-Firmware wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/FLIX-DitroniX-Power-Energy-Monitors-Firmware/) · [Discussions](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware/discussions)
+<!-- /ditronix-guide-links -->
+
 ### Current sensing and calibration
 
 Choose the hardware profile for the fitted meter. Each board’s CT and Rogowski guides cover the input settings. The firmware guides include the standard **100 A / 50 mA reference** and the **100–500 A CT** register and readout examples.
