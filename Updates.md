@@ -1,5 +1,9 @@
 # Updates to the FliX Firmware project
 
+<!-- ditronix-updates-introduction -->
+This page tracks FliX Firmware releases, development changes and availability updates.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
